@@ -1,0 +1,14 @@
+tabulate==0.9.0
+
+# ZKTeco Device Communication
+pyzk==0.9.2
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Date/Time Handling
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Security
+cryptography==41.0.7
